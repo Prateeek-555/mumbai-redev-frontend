@@ -1,16 +1,18 @@
-# React + Vite
+# Mumbai ReDev.AI — Redevelopment Deal Room & Underwriting Co-Pilot
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI-assisted Mumbai Real Estate Business Development & Techno-Commercial Underwriting platform built for evaluating housing society redevelopment proposals under **DCPR 2034**.
 
-Currently, two official plugins are available:
+**Live App:** https://mumbai-redev-ai.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Core Capabilities
+- **Cross-Document Proposal & PDF Auditor:** Ingests multi-page Marathi/English Property Register (PR) cards, Lease Deeds, Court Orders, and BMC DP 2034 Remarks (up to 10 files / 50 MB) to detect legal/commercial contradictions and flag low-confidence items (`[NEEDS CLARIFICATION]`).
+- **Deterministic Feasibility Stress-Tester & Excel Export:** Models live construction cost (`Rs./sq.ft`), sale realization (`Rs./sq.ft`), finance burn, and downside sensitivity (`-Sale Price %` & `+Approval Delay Months`), exporting formatted `.xlsx` workbooks.
+- **Active Mumbai Deal Pipeline:** Tracks society deals from initial screening through Development Agreement execution with DCPR 2034 compliance checks and Investment Committee briefs.
 
-## React Compiler
+## Tech Stack
+- **Frontend:** React, Vite, Responsive CSS
+- **Backend:** Java 17, Spring Boot, Apache PDFBox, Apache POI (`.xlsx`), Gemini Multimodal API
+- **Database & Hosting:** MySQL (Aiven), Docker (Render), Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+**Built by:** [Prateek Chaudhari](https://github.com/Prateeek-555)
