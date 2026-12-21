@@ -2,7 +2,11 @@
 
 An AI-assisted Mumbai Real Estate Business Development & Techno-Commercial Underwriting platform built for evaluating housing society redevelopment proposals under **DCPR 2034**.
 
-**Live App:** https://mumbai-redev-ai.vercel.app
+## System Repositories & Live Deployment
+- **Live Production App:** https://mumbai-redev-ai.vercel.app
+- **Backend API (Java 17, Spring Boot, MySQL, Gemini):** https://github.com/Prateeek-555/mumbai-redev-backend
+- **Frontend UI (React, Vite, Responsive CSS):** https://github.com/Prateeek-555/mumbai-redev-frontend
+
 
 ## Core Capabilities
 - **Cross-Document Proposal & PDF Auditor:** Ingests multi-page Marathi/English Property Register (PR) cards, Lease Deeds, Court Orders, and BMC DP 2034 Remarks (up to 10 files / 50 MB) to detect legal/commercial contradictions and flag low-confidence items (`[NEEDS CLARIFICATION]`).
